@@ -1,0 +1,66 @@
+*{
+  margin:0;
+}
+:root{
+  --red:#d01c28;
+  --gray:#2e2e2e;
+}
+.container{
+  max-width: 1280px;
+  margin: 0 auto;
+}
+nav{
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  height: 72px;
+}
+nav ul{
+  list-style: none;
+  gap: 24px;
+  display: flex;
+}
+button{
+  all: unset;
+  padding: 6px 16px;
+  background: var(--red);
+  height: 32px;
+  color: black;
+  font-weight: 500;
+  border-radius: 15px;
+}
+.hero{
+  display: flex;
+  align-items: center;
+  height: calc(100vh - 72px);
+}
+.hero-content{
+  flex-direction: column;
+  gap: 36px;
+}
+.hero h1{
+  font-weight: 800;
+  line-height: 102px;
+  font-size:108px;
+}
+.hero p{
+  font-weight: 600;
+  color:var(--gray);
+}
+.hero-btn{
+  display: flex;
+  gap:40px;
+}
+.sec-btn{
+  background: transparent;
+  color: var(--gray);
+  border: 1px solid gray;
+}
+.shopping p{
+  font-size: 14px;
+  margin-bottom: 8px; 
+}
+.brand-icons{
+  display: flex;
+  gap: 16px;
+}
